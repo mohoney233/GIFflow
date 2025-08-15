@@ -66,6 +66,7 @@ pip install -r requirements.txt
 
 # 运行程序
 python main.py
+或者直接运行 start.bat
 ```
 
 ## 🎯 使用指南
@@ -129,7 +130,6 @@ GIFflow/
 │   └── utils/             # 工具模块
 │       └── resource_manager.py   # 资源管理
 ├── main.py                # 程序入口
-├── build_exe.py          # 打包脚本
 ├── ico_image.ico         # 程序图标
 ├── ico_image.png         # 帮助图标
 └── README.md             # 项目说明
@@ -144,14 +144,6 @@ pip install customtkinter Pillow pyperclip pywin32
 
 # 安装打包工具（可选）
 pip install pyinstaller
-```
-
-### 构建可执行文件
-```bash
-# 运行打包脚本
-python build_exe.py
-
-# 生成的可执行文件位于 dist/ 目录
 ```
 
 ### 依赖说明
@@ -189,9 +181,8 @@ python build_exe.py
 
 如果您在使用过程中遇到问题或有任何建议，请通过以下方式联系：
 
-- **Issues**: [GitHub Issues](https://github.com/your-username/GIFflow/issues)
-- **Email**: your-email@example.com
-- **讨论**: [GitHub Discussions](https://github.com/your-username/GIFflow/discussions)
+- **Issues**: [GitHub Issues](https://github.com/mohoney233/GIFflow/issues)
+- **bilibili**: [我的b站主页](https://space.bilibili.com/432133610/)
 
 ## 📄 许可证
 
@@ -201,5 +192,5 @@ python build_exe.py
 
 <div align="center">
   <strong>🎉 感谢使用 GIFflow！</strong><br>
-  如果这个项目对您有帮助，请考虑给我们一个 ⭐ Star
+  如果这个项目对您有帮助，请考虑给我一个 ⭐ Star
 </div>
